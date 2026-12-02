@@ -1,0 +1,55 @@
+{
+  "source_file": "2026-12-01_sierra-pacific-power-co_0001104659-26-133373.txt",
+  "model": "claude-haiku-4-5-20251001",
+  "extracted_at": "2026-12-02T01:15:05",
+  "usage": {
+    "input_tokens": 4040,
+    "output_tokens": 575
+  },
+  "data": {
+    "is_bond_pricing": true,
+    "not_bond_reason": null,
+    "issuer": "Sierra Pacific Power Company d/b/a NV Energy",
+    "sector": "Utilities",
+    "trade_date": "2026-12-01",
+    "settlement_date": "2026-12-03",
+    "rating_moodys": "A3",
+    "rating_sp": "A",
+    "rating_fitch": null,
+    "bookrunners": [
+      "BofA Securities, Inc.",
+      "CIBC World Markets Corp.",
+      "Citigroup Global Markets Inc.",
+      "MUFG Securities Americas Inc.",
+      "SMBC Nikko Securities America, Inc.",
+      "U.S. Bancorp Investments, Inc.",
+      "BMO Capital Markets Corp.",
+      "BNY Mellon Capital Markets, LLC",
+      "Huntington Securities, Inc.",
+      "KeyBanc Capital Markets Inc.",
+      "nabSecurities, LLC",
+      "RBC Capital Markets, LLC",
+      "Regions Securities LLC",
+      "Scotia Capital (USA) Inc.",
+      "TD Securities (USA) LLC",
+      "Truist Securities, Inc."
+    ],
+    "use_of_proceeds": null,
+    "tranches": [
+      {
+        "currency": "USD",
+        "principal_amount": 400000000,
+        "coupon_pct": 6.05,
+        "coupon_type": "fixed",
+        "maturity_date": "2037-02-15",
+        "first_call_date": "2036-11-15",
+        "benchmark": "UST 5.000% due November 15, 2036",
+        "spread_bps": 102,
+        "yield_pct": 6.078,
+        "issue_price_pct": 99.8,
+        "seniority": "senior unsecured",
+        "pricing_quote": "Spread to Benchmark Treasury: +102 basis points; Re-offer Yield: 6.078%"
+      }
+    ]
+  }
+}

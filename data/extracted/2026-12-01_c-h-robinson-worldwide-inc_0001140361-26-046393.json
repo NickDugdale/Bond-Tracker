@@ -1,0 +1,87 @@
+{
+  "source_file": "2026-12-01_c-h-robinson-worldwide-inc_0001140361-26-046393.txt",
+  "model": "claude-haiku-4-5-20251001",
+  "extracted_at": "2026-12-02T01:14:48",
+  "usage": {
+    "input_tokens": 4611,
+    "output_tokens": 1105
+  },
+  "data": {
+    "is_bond_pricing": true,
+    "not_bond_reason": null,
+    "issuer": "C.H. Robinson Worldwide, Inc.",
+    "sector": "Industrials",
+    "trade_date": "2026-12-01",
+    "settlement_date": "2026-12-07",
+    "rating_moodys": "Baa2",
+    "rating_sp": "BBB+",
+    "rating_fitch": null,
+    "bookrunners": [
+      "Morgan Stanley & Co. LLC",
+      "J.P. Morgan Securities LLC",
+      "U.S. Bancorp Investments, Inc.",
+      "Wells Fargo Securities, LLC",
+      "BMO Capital Markets Corp.",
+      "BNP Paribas Securities Corp."
+    ],
+    "use_of_proceeds": null,
+    "tranches": [
+      {
+        "currency": "USD",
+        "principal_amount": 800000000,
+        "coupon_pct": 5.85,
+        "coupon_type": "fixed",
+        "maturity_date": "2029-12-10",
+        "first_call_date": "2029-11-10",
+        "benchmark": "UST 4.625% due November 15, 2029",
+        "spread_bps": 100,
+        "yield_pct": 5.86,
+        "issue_price_pct": 99.972,
+        "seniority": "senior unsecured",
+        "pricing_quote": "Spread to Benchmark Treasury: + 100 basis points; Yield to Maturity: 5.860%"
+      },
+      {
+        "currency": "USD",
+        "principal_amount": 800000000,
+        "coupon_pct": 6.0,
+        "coupon_type": "fixed",
+        "maturity_date": "2031-12-10",
+        "first_call_date": "2031-11-10",
+        "benchmark": "UST 4.625% due November 30, 2031",
+        "spread_bps": 115,
+        "yield_pct": 6.037,
+        "issue_price_pct": 99.841,
+        "seniority": "senior unsecured",
+        "pricing_quote": "Spread to Benchmark Treasury: + 115 basis points; Yield to Maturity: 6.037%"
+      },
+      {
+        "currency": "USD",
+        "principal_amount": 600000000,
+        "coupon_pct": 6.25,
+        "coupon_type": "fixed",
+        "maturity_date": "2033-12-10",
+        "first_call_date": "2033-10-10",
+        "benchmark": "UST 4.625% due November 30, 2033",
+        "spread_bps": 130,
+        "yield_pct": 6.263,
+        "issue_price_pct": 99.926,
+        "seniority": "senior unsecured",
+        "pricing_quote": "Spread to Benchmark Treasury: + 130 basis points; Yield to Maturity: 6.263%"
+      },
+      {
+        "currency": "USD",
+        "principal_amount": 800000000,
+        "coupon_pct": 6.45,
+        "coupon_type": "fixed",
+        "maturity_date": "2036-12-10",
+        "first_call_date": "2036-09-10",
+        "benchmark": "UST 5.000% due November 15, 2036",
+        "spread_bps": 140,
+        "yield_pct": 6.454,
+        "issue_price_pct": 99.97,
+        "seniority": "senior unsecured",
+        "pricing_quote": "Spread to Benchmark Treasury: + 140 basis points; Yield to Maturity: 6.454%"
+      }
+    ]
+  }
+}

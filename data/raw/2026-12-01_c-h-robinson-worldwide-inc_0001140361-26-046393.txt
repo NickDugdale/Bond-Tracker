@@ -1,0 +1,107 @@
+SOURCE: https://www.sec.gov/Archives/edgar/data/1043277/000114036126046393/ny20086156x4_fwp.htm
+ISSUER (SEC filer): C. H. ROBINSON WORLDWIDE, INC.
+FILED: 2026-12-01
+========================================
+FWP
+1
+ny20086156x4_fwp.htm
+FWP
+Filed pursuant to Rule 433
+Issuer Free Writing Prospectus supplementing
+the Preliminary Prospectus Supplement dated November 30, 2026
+and the Prospectus dated April 29, 2024
+Registration No. 333-278988
+C.H. ROBINSON WORLDWIDE, INC.
+PRICING TERM SHEET
+$800,000,000
+5.850
+% Senior Notes due 2029
+$
+800,000,000
+6.000
+% Senior Notes due 2031
+$6
+00,000,000
+6.250% Senior Notes due 2033
+$
+800,000,000
+6.450% Senior Notes due 2036
+December 1, 2026
+The information in this pricing term sheet supplements the information in C.H. Robinson Worldwide, Inc.’s preliminary prospectus supplement, dated November 30
+, 2026 (the “
+Preliminary Prospectus
+”) and supersedes the information in the Preliminary Prospectus to the extent inconsistent with the information in the Preliminary Prospectus. Otherwise, this pricing term sheet is qualified in its entirety by reference to the Preliminary Prospectus. Unless otherwise indicated, capitalized terms used but not defined herein have the meaning assigned to such terms in the Preliminary Prospectus.
+Terms Applicable to Each Series of the Notes
+Issuer: | C.H. Robinson Worldwide, Inc.
+Expected Ratings*: | Baa2 (Stable) / BBB+ (Negative) (Moody's / S&P)
+Format: | SEC Registered
+Trade Date: | December 1 , 2026
+Settlement Date: | December 7 , 2026 (T+4 )
+Interest Payment
+Dates: | Semi-annually on each June 10 and December 10 of each year, commencing on
+June 10, 2027
+Denominations: | $2,000 and integral multiples of $1,000 in excess thereof
+Joint Book-Running Managers: | Morgan Stanley & Co. LLC J.P. Morgan Securities LLC U.S. Bancorp Investments, Inc. Wells Fargo Securities, LLC BMO Capital Markets Corp. BNP Paribas Securities Corp.
+Co-Managers: | BofA Securities, Inc. HSBC Securities (USA) Inc. PNC Capital Markets LLC
+Special Mandatory Redemption: | If (i) the Issuer does not consummate the Acquisition on or prior to the later of (x) the Acquisition Outside Date and (y) such later date to which the termination date under the Merger Agreement as in effect on the closing date of this offering may be amended in accordance with the terms thereof (such later date, the “Special Mandatory Redemption End Date”), (ii) on or prior to the Special Mandatory Redemption End Date, the Merger Agreement with respect to the Acquisition is terminated or (iii) the Issuer otherwise notifies the trustee in writing that the Issuer will not pursue the consummation of the Acquisition, then the Issuer will be required to redeem all of the notes of each series at a redemption price equal to 101% of the aggregate principal amount of such notes, plus accrued and unpaid interest thereon, if any, to, but excluding, the Special Mandatory Redemption Date. The net proceeds from the offering of the notes will not be deposited into an escrow account pending any Special Mandatory Redemption of the notes. See “Description of Notes—Special Mandatory Redemption” in the Preliminary Prospectus.
+1
+Terms Applicable to 5.850% Senior Notes due 2029
+Principal Amount: | $800,000,000
+Maturity Date: | December 10, 2029
+Benchmark Treasury: | 4.625% due November 15, 2029
+Benchmark Treasury Price and Yield: | 99-11+; 4.860%
+Spread to Benchmark Treasury: | + 100 basis points
+Yield to Maturity: | 5.860%
+Price to Public: | 99.972%
+Coupon (Interest Rate): | 5.850%
+Optional Redemption—Make-Whole Call: | Prior to November 10, 2029 (one month prior to the Maturity Date), make-whole redemption at the greater of par and a discount rate of T+15 basis points
+Optional Redemption—Par Call: | On or after November 10, 2029 (one month prior to the Maturity Date)
+CUSIP Number: | 12541W AC4
+ISIN Number: | US12541WAC47
+Terms Applicable to 6.000% Senior Notes due 2031
+Principal Amount: | $800,000,000
+Maturity Date: | December 10, 2031
+Benchmark Treasury: | 4.625% due November 30, 2031
+Benchmark Treasury Price and Yield: | 98-27 1/4; 4.887%
+Spread to Benchmark Treasury: | + 115 basis points
+Yield to Maturity: | 6.037%
+Price to Public: | 99.841%
+Coupon (Interest Rate): | 6.000%
+Optional Redemption—Make-Whole Call: | Prior to November 10, 2031 (one month prior to the Maturity Date), make-whole redemption at the greater of par and a discount rate of T+20 basis points
+Optional Redemption—Par Call: | On or after November 10, 2031 (one month prior to the Maturity Date)
+CUSIP Number: | 12541W AD2
+ISIN Number: | US12541WAD20
+2
+Terms Applicable to 6.250% Senior Notes due 2033
+Principal Amount: | $600,000,000
+Maturity Date: | December 10, 2033
+Benchmark Treasury: | 4.625% due November 30, 2033
+Benchmark Treasury Price and Yield: | 98-00 3/4; 4.963%
+Spread to Benchmark Treasury: | + 130 basis points
+Yield to Maturity: | 6.263%
+Price to Public: | 99.926%
+Coupon (Interest Rate): | 6.250%
+Optional Redemption—Make-Whole Call: | Prior to October 10, 2033 (two months prior to the Maturity Date), make-whole redemption at the greater of par and a discount rate of T+20 basis points
+Optional Redemption—Par Call: | On or after October 10, 2033 (two months prior to the Maturity Date)
+CUSIP Number: | 12541W AE0
+ISIN Number: | US12541WAE03
+Terms Applicable to 6.450% Senior Notes due 2036
+Principal Amount: | $800,000,000
+Maturity Date: | December 10, 2036
+Benchmark Treasury: | 5.000% due November 15, 2036
+Benchmark Treasury Price and Yield: | 99-18+; 5.054%
+Spread to Benchmark Treasury: | + 140 basis points
+Yield to Maturity: | 6.454%
+Price to Public: | 99.970%
+Coupon (Interest Rate): | 6.450%
+Optional Redemption—Make-Whole Call: | Prior to September 10, 2036 (three months prior to the Maturity Date), make-whole redemption at the greater of par and a discount rate of T+25 basis points
+Optional Redemption—Par Call: | On or after September 10, 2036 (three months prior to the Maturity Date)
+CUSIP Number: | 12541W AF7
+ISIN Number: | US12541WAF77
+*Note:
+A securities rating is not a recommendation to buy, sell or hold securities and may be subject to revision or withdrawal at any time.
+3
+The Issuer has filed a registration statement (including a prospectus) and related preliminary prospectus supplement with the Securities and Exchange Commission (“SEC”) for the offering to which this communication relates. Before you invest, you should read the prospectus in that registration statement, the preliminary prospectus supplement and other documents the Issuer has filed with the SEC for more complete information about the Issuer and this offering. You may get these documents for free by visiting EDGAR on the SEC website at www.sec.gov. Alternatively, the Issuer, any underwriter or any dealer participating in the offering will arrange to send you the prospectus if you request it by contacting Morgan Stanley & Co. LLC at 1-866-718-1649, J.P. Morgan Securities LLC at 1-212-834-4533, U.S. Bancorp Investments, Inc. at 877-558-2607 or Wells Fargo Securities, LLC at 1-800-645-3751.
+The Issuer expects to deliver the Notes against payment for the Notes on or about December 7, 2026, which will be the fourth business day following the date hereof (such settlement cycle being referred to as “T+4”). Under Rule 15c6-1 of the Exchange Act, trades in the secondary market generally are required to settle in one business day, unless the parties to a trade expressly agree otherwise. Accordingly, purchasers who wish to trade notes on any date prior to the first business day before delivery will be required, by virtue of the fact that the notes initially will settle in T+4, to specify alternative settlement arrangements to prevent a failed settlement.
+Any disclaimers or other notices that may appear below are not applicable to this communication and should be disregarded. Such disclaimers or other notices were automatically generated as a result of this communication being sent via Bloomberg email or another communication system.
+4

@@ -1,0 +1,43 @@
+{
+  "source_file": "2026-11-30_florida-power-light-co_0001193125-26-481593.txt",
+  "model": "claude-haiku-4-5-20251001",
+  "extracted_at": "2026-12-02T01:14:30",
+  "usage": {
+    "input_tokens": 4124,
+    "output_tokens": 464
+  },
+  "data": {
+    "is_bond_pricing": true,
+    "not_bond_reason": null,
+    "issuer": "Florida Power & Light Company",
+    "sector": "Utilities",
+    "trade_date": "2026-11-30",
+    "settlement_date": "2026-12-02",
+    "rating_moodys": "A1",
+    "rating_sp": "A",
+    "rating_fitch": null,
+    "bookrunners": [
+      "UBS Securities LLC",
+      "Morgan Stanley & Co. LLC",
+      "RBC Capital Markets, LLC",
+      "J.P. Morgan Securities LLC"
+    ],
+    "use_of_proceeds": null,
+    "tranches": [
+      {
+        "currency": "USD",
+        "principal_amount": 218037000,
+        "coupon_pct": null,
+        "coupon_type": "floating",
+        "maturity_date": "2076-12-01",
+        "first_call_date": "2056-12-01",
+        "benchmark": "Compounded SOFR",
+        "spread_bps": -35,
+        "yield_pct": null,
+        "issue_price_pct": 100.0,
+        "seniority": "senior unsecured",
+        "pricing_quote": "Floating rate based on Compounded SOFR minus 0.35%, calculated quarterly"
+      }
+    ]
+  }
+}

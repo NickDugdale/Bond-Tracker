@@ -1,67 +1,67 @@
 {
-  "date": "2026-11-25",
-  "documents": 168,
-  "values_checked": 2584,
+  "date": "2026-12-02",
+  "documents": 176,
+  "values_checked": 2696,
   "grounded_pct": 98.4,
   "per_field": [
     {
       "field": "spread_bps",
-      "values": 325,
-      "grounded": 304,
-      "pct": 93.5
+      "values": 339,
+      "grounded": 316,
+      "pct": 93.2
     },
     {
       "field": "first_call_date",
-      "values": 276,
-      "grounded": 267,
-      "pct": 96.7
+      "values": 290,
+      "grounded": 281,
+      "pct": 96.9
     },
     {
       "field": "maturity_date",
-      "values": 336,
-      "grounded": 327,
-      "pct": 97.3
+      "values": 350,
+      "grounded": 341,
+      "pct": 97.4
     },
     {
       "field": "rating_fitch",
-      "values": 92,
-      "grounded": 91,
+      "values": 95,
+      "grounded": 94,
       "pct": 98.9
     },
     {
       "field": "rating_sp",
-      "values": 134,
-      "grounded": 133,
+      "values": 141,
+      "grounded": 140,
       "pct": 99.3
     },
     {
       "field": "issue_price_pct",
-      "values": 339,
-      "grounded": 339,
+      "values": 353,
+      "grounded": 353,
       "pct": 100.0
     },
     {
       "field": "principal_amount",
-      "values": 339,
-      "grounded": 339,
+      "values": 353,
+      "grounded": 353,
       "pct": 100.0
     },
     {
       "field": "coupon_pct",
-      "values": 321,
-      "grounded": 321,
+      "values": 334,
+      "grounded": 334,
       "pct": 100.0
     },
     {
       "field": "rating_moodys",
-      "values": 134,
-      "grounded": 134,
+      "values": 141,
+      "grounded": 141,
       "pct": 100.0
     },
     {
       "field": "yield_pct",
-      "values": 288,
-      "grounded": 288,
+      "values": 300,
+      "grounded": 300,
       "pct": 100.0
     }
   ]

@@ -1,0 +1,69 @@
+SOURCE: https://www.sec.gov/Archives/edgar/data/10795/000114036126046099/ef20086781_fwp.htm
+ISSUER (SEC filer): BECTON DICKINSON & CO
+FILED: 2026-11-30
+========================================
+FWP
+1
+ef20086781_fwp.htm
+FWP
+Filed pursuant to Rule 433
+Issuer Free Writing Prospectus dated November 30, 2026 Supplementing the Preliminary Prospectus Supplement dated November 30, 2026
+Registration Statement No. 333-279084
+Pricing Term Sheet
+Becton, Dickinson and Company
+€500,000,000 3.901
+% Notes due 2029
+(the “Notes”)
+Issuer: | Becton, Dickinson and Company (the “Company”)
+Aggregate Principal Amount Offered: | €500,000,000
+Maturity Date: | December 9, 2029
+Trade Date: | November 30, 2026
+Settlement Date: | December 9, 2026 (T+7)*
+Type of Offering: | SEC Registered
+Coupon (Interest Rate): | 3.901%
+Price to Public (Issue Price): | 100.000% of principal amount
+Underwriting Discount: | 0.250%
+Yield to Maturity: | 3.901%
+Spread to Benchmark German Government Security: | +83.5 basis points
+Benchmark German Government Security: | 2.500% OBL due October 11, 2029 (Series 190)
+Benchmark German Government Security Price/Yield: | 98.470% / 3.066%
+Mid-Swap Yield: | 3.271%
+Spread to Mid-Swap Yield: | +63 basis points
+Interest Payment Dates: | Annually, on December 9, commencing December 9, 2027.
+Day Count Convention: | ACTUAL/ACTUAL (ICMA)
+Optional Redemption: | The Notes will be redeemable at the Company’s option, in whole or in part, at any time and from time to time prior to November 9, 2029 (one month prior to the maturity date), at a redemption price equal to the greater of (1) 100 % of the principal amount of the Notes to be redeemed and (2) the sum of the present values of the remaining scheduled payments on the Notes being redeemed, discounting such
+payments to the redemption date on an annual basis (ACTUAL/ACTUAL (ICMA)) at the applicable comparable
+government bond rate, plus 15 basis points, plus, in each case, accrued and
+unpaid interest thereon to, but excluding, the redemption date. At any time on or after November 9 , 2029 (one month prior to the maturity
+date), the Notes will be redeemable at the Company’s option, in whole or in part, at any time and from time to time, at a redemption price equal to 100 %
+of the principal amount of the Notes to be redeemed, plus accrued and unpaid interest thereon to, but excluding, the redemption date.
+Redemption for Tax Reasons: | If, as a result of any change in, or amendment to, the tax laws of the United States, or the official interpretation thereof, the Company becomes
+or, based upon a written opinion of independent counsel selected by the Company, will become obligated to pay additional amounts with respect to the Notes, the Company may at any time at its option redeem, in whole, but not in part, the
+Notes at 100% of the principal amount plus accrued and unpaid interest to the date of redemption.
+Change of Control: | If a change of control triggering event occurs, unless the Company has exercised its right to redeem the Notes as described under “Optional
+Redemption” or “Redemption for Tax Reasons,” the Company will be required to make an offer to each holder of the outstanding Notes to repurchase all or any portion of such holder’s Notes at a purchase price of 101% of the principal amount
+plus accrued and unpaid interest to, but excluding, the date of purchase.
+Settlement: | Euroclear/Clearstream
+Listing: | Application will be made to have the Notes listed on the New York Stock Exchange.
+Common Code/ISIN: | 358678564 / XS3586785647
+Denominations: | €100,000 x €1,000
+Stabilization: | Stabilization/FCA
+Joint Book-Running Managers: | Barclays Bank PLC Goldman Sachs & Co. LLC
+Passives: | MUFG Securities EMEA Plc Scotiabank (Ireland) Designated Activity Company U.S. Bancorp Investments, Inc.
+Co-Managers: | Academy Securities, Inc. Banco Santander, S.A. ING Bank N.V., Belgian branch Intesa Sanpaolo IMI Securities Corp. Loop Capital Markets LLC Siebert Williams Shank & Co., LLC Standard Chartered Bank TD Global Finance unlimited company
+* | Under Rule 15c6-1 under the Securities Exchange Act of 1934, trades in the secondary market generally are required to settle in one business day, unless the parties to any such
+trade expressly agree otherwise. Accordingly, purchasers who wish to trade the Notes prior to the business day preceding the settlement date will be required, by virtue of the fact that the Notes initially settle on the seventh business day
+following the Trade Date, to specify an alternate settlement arrangement at the time of any such trade to prevent a failed settlement. Purchasers of the Notes who wish to trade the Notes prior to their date of delivery hereunder should
+consult their advisors.
+The Issuer has filed a registration statement with the SEC (including a prospectus and a preliminary prospectus supplement), for the offering to
+which this communication relates. Before you invest, you should read the prospectus and the preliminary prospectus supplement in that registration statement and other documents the Issuer has filed with the SEC for more complete information about
+the Issuer and this offering. You may get these documents for free by visiting EDGAR on the SEC Web site at
+http://www.sec.gov.
+Alternatively, the Issuer, any underwriter
+or any dealer participating in the offering will arrange to send you the prospectus if you request it by contacting Barclays Bank PLC toll-free at 1-888-603-5847 or Goldman Sachs & Co. LLC toll-free at 1-866-718-1649.
+This pricing term sheet supplements the preliminary prospectus supplement dated November 30, 2026 relating to the prospectus dated December 3, 2025.
+MiFID II and the UK MiFIR Product Governance Rules professionals/ECPs-only / No PRIIPs KID or DISC disclosure document – Manufacturer target market
+(MiFID II product governance and the UK MiFIR Product Governance Rules) is eligible counterparties and professional clients only (all distribution channels). No PRIIPs key information document (KID) has been prepared as not available to retail
+investors in EEA. No disclosure document required by the FCA Product Disclosure Sourcebook (DISC) has been prepared as not available to retail investors in the United Kingdom.
+Any disclaimers or other notices that may appear below are not applicable to this communication and should be disregarded. Such disclaimers or other
+notices were automatically generated as a result of this communication being sent via Bloomberg or another email system.

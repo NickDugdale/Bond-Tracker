@@ -1,0 +1,149 @@
+SOURCE: https://www.sec.gov/Archives/edgar/data/37634/000119312526482370/d136647dfwp.htm
+ISSUER (SEC filer): FLORIDA POWER & LIGHT CO
+FILED: 2026-12-01
+========================================
+FWP
+1
+d136647dfwp.htm
+FWP
+FWP
+Filed Pursuant to Rule 433
+Registration
+No. 333-278184-01
+Florida Power & Light Company
+Pricing Term Sheet
+November 30, 2026
+Issuer: | Florida Power & Light Company
+Designations: | First Mortgage Bonds, 5.75% Series due December 1, 2036 (“2036 Offered
+Bonds”)
+First Mortgage Bonds, 6.30% Series due December 1, 2056 (“2056 Offered
+Bonds”)
+First Mortgage Bonds, 6.40% Series due December 1, 2066 (“2066 Offered Bonds”,
+and together with the 2036 Offered Bonds and the 2056 Offered Bonds, the “Offered Bonds”)
+Registration Format: | SEC Registered
+Principal Amount: | 2036 Offered Bonds: $550,000,000
+2056 Offered Bonds: $1,250,000,000
+2066 Offered Bonds: $700,000,000
+Date of Maturity: | 2036 Offered Bonds: December 1, 2036
+2056 Offered Bonds: December 1, 2056
+2066 Offered Bonds: December 1, 2066
+Interest Payment Dates: | Semi-annually in arrears on June 1 and December 1, beginning June 1,
+2027
+Coupon Rate: | 2036 Offered Bonds: 5.75%
+2056 Offered Bonds: 6.30%
+2066 Offered Bonds: 6.40%
+Price to Public: | 2036 Offered Bonds: 99.865% of the principal amount thereof
+2056 Offered Bonds: 99.987% of the principal amount thereof
+2066 Offered Bonds: 99.700% of the principal amount
+thereof
+Benchmark Treasury: | 2036 Offered Bonds: 5.000% due November 15, 2036
+2056 Offered Bonds: 5.125% due August 15, 2056
+2066 Offered Bonds: 5.125% due August 15, 2056
+Benchmark Treasury Yield: | 2036 Offered Bonds: 4.938%
+2056 Offered Bonds: 5.321%
+2066 Offered Bonds: 5.321%
+Spread to Benchmark Treasury Yield: | 2036 Offered Bonds: 83 basis points
+2056 Offered Bonds: 98 basis points
+2066 Offered Bonds: 110 basis points
+Reoffer Yield: | 2036 Offered Bonds: 5.768%
+2056 Offered Bonds: 6.301%
+2066 Offered Bonds: 6.421%
+Optional Redemption: | 2036 Offered Bonds: Prior to September 1, 2036 (the “2036 Offered Bonds Par Call
+Date”) redeemable in whole or in part at any time and from time to time at a redemption price equal to the greater of (1)(a) the sum of the present values of the remaining scheduled payments of principal and interest thereon discounted to
+the redemption date (assuming the 2036 Offered Bonds matured on the 2036 Offered Bonds Par Call Date) on a semi-annual basis at the Treasury Rate plus 12.5 basis points less (b) interest accrued to the redemption date, and (2) 100% of
+the principal amount of the 2036 Offered Bonds to be redeemed, plus, in either case, accrued and unpaid interest thereon to the redemption date. On or after the 2036 Offered Bonds Par Call Date, redeemable at any time at a redemption price equal to
+100% of the principal amount of the 2036 Offered Bonds being redeemed plus accrued and unpaid interest thereon, if any, to the redemption date.
+2056 Offered Bonds: Prior to June 1, 2056 (the “2056 Offered Bonds Par Call
+Date”) redeemable in whole or in part at any time and from time to time at a redemption price equal to the greater of (1)(a) the sum of the present values of the remaining scheduled payments of principal and interest thereon discounted to
+the redemption date (assuming the 2056 Offered Bonds matured on the 2056 Offered Bonds Par Call Date) on a semi-annual basis at the Treasury Rate plus 15 basis points less (b) interest accrued to the redemption date, and (2) 100% of
+the principal
+2
+amount of the 2056 Offered Bonds to be redeemed, plus, in either case, accrued and unpaid interest thereon to the
+redemption date. On or after the 2056 Offered Bonds Par Call Date, redeemable at any time at a redemption price equal to 100% of the principal amount of the 2056 Offered Bonds being redeemed plus accrued and unpaid interest thereon, if any, to the
+redemption date.
+2066 Offered Bonds: Prior to June 1, 2066 (the “2066 Offered Bonds Par Call
+Date”) redeemable in whole or in part at any time and from time to time at a redemption price equal to the greater of (1)(a) the sum of the present values of the remaining scheduled payments of principal and interest thereon discounted to
+the redemption date (assuming the 2066 Offered Bonds matured on the 2066 Offered Bonds Par Call Date) on a semi-annual basis at the Treasury Rate plus 20 basis points less (b) interest accrued to the redemption date, and (2) 100% of
+the principal amount of the 2066 Offered Bonds to be redeemed, plus, in either case, accrued and unpaid interest thereon to the redemption date. On or after the 2066 Offered Bonds Par Call Date, redeemable at any time at a redemption price equal to
+100% of the principal amount of the 2066 Offered Bonds being redeemed plus accrued and unpaid interest thereon, if any, to the redemption date.
+Call for Tax Credit Event: | In whole but not in part at 101% of the principal amount of the Offered Bonds being redeemed plus
+accrued and unpaid interest (notice may be issued no later than June 4, 2027, for a redemption no less than 30 days nor more than 60 days after notice)
+Trade Date: | November 30, 2026
+Settlement Date:* | December 4, 2026 (T+4)
+CUSIP / ISIN Number: | 2036 Offered Bonds: 341081 HG5 / US341081 HG54
+2056 Offered Bonds: 341081 HH3 / US341081 HH38
+2066 Offered Bonds: 341081 HJ9 / US341081 HJ93
+Expected Credit Ratings:**
+Moody’s Investors Service Inc. | “Aa2” (stable)
+S&P Global Ratings | “A+” (stable)
+Fitch Ratings, Inc. | “AA-” (stable)
+3
+Joint Book-Running Managers:
+Credit Agricole Securities (USA) Inc.
+J.P. Morgan Securities LLC
+Mizuho Securities USA LLC
+MUFG
+Securities Americas Inc.
+RBC Capital Markets, LLC
+SMBC Nikko Securities America, Inc.
+ANZ Securities, Inc.
+BBVA
+Securities Inc.
+BMO Capital Markets Corp.
+BNY Mellon Capital Markets, LLC
+CaixaBank, S.A.
+Capital One
+Securities, Inc.
+Citizens JMP Securities, LLC
+Commerz Markets LLC
+Huntington
+Securities, Inc.
+Intesa Sanpaolo IMI Securities Corp.
+KeyBanc Capital Markets Inc.
+PNC
+Capital Markets LLC
+Scotia Capital (USA) Inc.
+SG Americas Securities, LLC
+Truist Securities, Inc.
+U.S.
+Bancorp Investments, Inc.
+Co-Managers:
+FNB America Securities LLC
+Hancock Whitney Investment Services, Inc.
+Independence Point Securities LLC
+NatWest Markets Securities Inc.
+Park Place Capital Securities Corp.
+Regions Securities LLC
+R.
+Seelaus & Co., LLC
+Siebert Williams Shank & Co., LLC
+Synovus Securities, Inc.
+WR
+Securities, LLC
+Concurrent Offering: | The Issuer’s $218,037,000 principal amount of Floating Rate Notes, Series due December 1, 2076. The
+offerings are not contingent on each other.
+* | It is expected that delivery of the Offered Bonds will be made against payment therefor on or about
+December 4, 2026. Under Rule 15c6-1 of the Securities Exchange Act of 1934, trades in the secondary market generally are required to settle in one business day, unless the parties to any such trade
+expressly agree otherwise. Accordingly, purchasers who wish to trade the Offered Bonds prior to the first business day before delivery of the Offered Bonds should specify an extended settlement cycle at the time they enter into any such trade to
+prevent failed settlement and should consult their own advisors.
+4
+** | A security rating is not a recommendation to buy, sell or hold securities and should be evaluated independently
+of any other rating. The rating is subject to revision or withdrawal at any time by the assigning rating organization.
+The terms
+“Tax Credit Event” and “Treasury Rate” have the meanings ascribed to such terms in the Issuer’s Preliminary Prospectus Supplement, dated November 30, 2026.
+The Issuer has filed a registration statement (including a prospectus) with the SEC for the offering to which this communication relates. Before you invest,
+you should read the prospectus in that registration statement and other documents the Issuer has filed with the SEC for more complete information about the Issuer and this offering. You may get these documents for free by visiting EDGAR on the SEC
+Web site at www.sec.gov. Alternatively, the Issuer, any underwriter or any dealer participating in the offering will arrange to send you the prospectus if you request it by calling Credit Agricole Securities (USA) Inc. toll-free at (866)
+807-6030;
+J.P. Morgan Securities LLC collect at (212)
+834-4533;
+Mizuho Securities USA LLC toll-free at (866)
+271-7403;
+MUFG Securities
+Americas Inc. toll-free at (877)
+649-6848;
+RBC Capital Markets, LLC toll-free at (866)
+375-6829;
+and SMBC Nikko Securities America, Inc. toll-free at (888)
+868-6856.
+5

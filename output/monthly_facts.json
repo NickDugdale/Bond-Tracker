@@ -1,156 +1,161 @@
 {
   "period": "month",
-  "label": "October 2026",
-  "start": "01 Oct 2026",
-  "end": "31 Oct 2026",
+  "label": "November 2026",
+  "start": "01 Nov 2026",
+  "end": "30 Nov 2026",
   "this_period": {
-    "volume_usd_bn": 64.4,
-    "deals": 22,
-    "bonds": 56,
+    "volume_usd_bn": 147.7,
+    "deals": 71,
+    "bonds": 165,
     "ig_share_pct": 86,
     "currencies": [
+      "CAD",
       "EUR",
+      "JPY",
       "USD"
     ],
-    "hybrid_or_subordinated_deals": 1,
+    "hybrid_or_subordinated_deals": 6,
     "sector_volume_usd_bn": {
-      "Technology": 27.0,
-      "Financials": 23.0,
-      "Consumer": 8.0,
-      "Industrials": 4.8,
-      "Healthcare": 0.6,
-      "Real Estate": 0.6,
-      "Utilities": 0.4
+      "Technology": 63.9,
+      "Industrials": 20.6,
+      "Healthcare": 17.4,
+      "Utilities": 14.7,
+      "Financials": 13.4,
+      "Telecoms & Media": 8.4,
+      "Energy": 4.2,
+      "Consumer": 1.4,
+      "Government &amp; Agency": 1.4,
+      "Government & Agency": 1.4,
+      "Real Estate": 0.8
     }
   },
   "senior_ig_spreads_by_tenor": {
     "1-3y": {
-      "bonds_this_period": 12,
-      "median_this_period_bps": 76,
-      "bonds_prior": 17,
-      "median_prior_bps": 55,
+      "bonds_this_period": 17,
+      "median_this_period_bps": 88,
+      "bonds_prior": 29,
+      "median_prior_bps": 63,
       "vs_prior": "wider"
     },
     "5y": {
-      "bonds_this_period": 12,
-      "median_this_period_bps": 94,
-      "bonds_prior": 18,
-      "median_prior_bps": 82,
-      "vs_prior": "wider"
-    },
-    "7y": {
-      "bonds_this_period": 4,
-      "median_this_period_bps": 62,
-      "bonds_prior": 12,
-      "median_prior_bps": 92,
+      "bonds_this_period": 20,
+      "median_this_period_bps": 75,
+      "bonds_prior": 30,
+      "median_prior_bps": 85,
       "vs_prior": "tighter"
     },
-    "10y": {
-      "bonds_this_period": 9,
+    "7y": {
+      "bonds_this_period": 12,
       "median_this_period_bps": 90,
       "bonds_prior": 16,
+      "median_prior_bps": 85,
+      "vs_prior": "wider"
+    },
+    "10y": {
+      "bonds_this_period": 27,
+      "median_this_period_bps": 95,
+      "bonds_prior": 25,
       "median_prior_bps": 102,
       "vs_prior": "tighter"
     },
     "20y": {
-      "bonds_this_period": 1,
-      "median_this_period_bps": 85,
-      "bonds_prior": 1,
-      "median_prior_bps": 108,
+      "bonds_this_period": 2,
+      "median_this_period_bps": 268,
+      "bonds_prior": 2,
+      "median_prior_bps": 96,
       "vs_prior": "too few bonds to compare"
     },
     "30y+": {
-      "bonds_this_period": 3,
-      "median_this_period_bps": 95,
-      "bonds_prior": 5,
-      "median_prior_bps": 115,
-      "vs_prior": "tighter"
+      "bonds_this_period": 8,
+      "median_this_period_bps": 105,
+      "bonds_prior": 8,
+      "median_prior_bps": 100,
+      "vs_prior": "wider"
     }
   },
   "prior_period": {
     "from": "20 Aug 2026",
-    "months": 1.4,
-    "avg_monthly_volume_usd_bn": 64.4
+    "months": 2.4,
+    "avg_monthly_volume_usd_bn": 63.9
   },
-  "chart_window_from": "20 Aug 2026",
+  "chart_window_from": "01 Sep 2026",
   "notable_deals": [
     {
-      "issuer": "Microsoft",
-      "trade_date": "29 Oct",
-      "rating": "AAA",
+      "issuer": "Meta Platforms",
+      "trade_date": "03 Nov",
+      "rating": "AA-",
       "currency": "USD",
-      "size_usd_m": 25000,
-      "bonds": 10,
-      "tenors": "2y, 3y, 5y, 7y, 10y, 20y, 30y, 40y",
-      "spread_range": "+25 to +105",
+      "size_usd_m": 15000,
+      "bonds": 5,
+      "tenors": "5y, 7y, 10y, 20y, 30y",
+      "spread_range": "+110 to +220",
       "hybrid_or_sub": false,
       "sector": "Technology"
     },
     {
-      "issuer": "JPMorgan Chase",
-      "trade_date": "13 Oct",
-      "rating": "NR",
-      "currency": "USD",
-      "size_usd_m": 7000,
-      "bonds": 3,
-      "tenors": "3y, 10y",
-      "spread_range": "+70 to +90",
-      "hybrid_or_sub": false,
-      "sector": "Financials"
-    },
-    {
-      "issuer": "HSBC Holdings",
-      "trade_date": "29 Oct",
-      "rating": "A-",
-      "currency": "USD",
-      "size_usd_m": 4250,
-      "bonds": 2,
-      "tenors": "5y, 10y",
-      "spread_range": "+105 to +130",
-      "hybrid_or_sub": false,
-      "sector": "Financials"
-    },
-    {
-      "issuer": "Procter & Gamble",
-      "trade_date": "26 Oct",
-      "rating": "AA-",
-      "currency": "USD",
-      "size_usd_m": 4000,
-      "bonds": 4,
-      "tenors": "5y, 7y, 10y, 30y",
-      "spread_range": "+30 to +60",
-      "hybrid_or_sub": false,
-      "sector": "Consumer"
-    },
-    {
-      "issuer": "Barclays",
-      "trade_date": "29 Oct",
-      "rating": "BBB+",
-      "currency": "USD",
-      "size_usd_m": 4000,
-      "bonds": 3,
-      "tenors": "3y, 5y, 10y",
-      "spread_range": "+100 to +143",
-      "hybrid_or_sub": false,
-      "sector": "Financials"
-    },
-    {
-      "issuer": "Procter & Gamble",
-      "trade_date": "27 Oct",
+      "issuer": "Meta Platforms",
+      "trade_date": "04 Nov",
       "rating": "AA-",
       "currency": "EUR",
-      "size_usd_m": 3726,
-      "bonds": 4,
-      "tenors": "4y, 8y, 12y, 20y",
-      "spread_range": "+38 to +120",
+      "size_usd_m": 10318,
+      "bonds": 6,
+      "tenors": "4y, 6y, 8y, 12y, 18y, 38y",
+      "spread_range": "+129 to +276",
       "hybrid_or_sub": false,
-      "sector": "Consumer"
+      "sector": "Technology"
+    },
+    {
+      "issuer": "Oracle",
+      "trade_date": "02 Nov",
+      "rating": "BBB",
+      "currency": "USD",
+      "size_usd_m": 10000,
+      "bonds": 5,
+      "tenors": "3y, 5y, 7y, 10y, 20y",
+      "spread_range": "+240 to +335",
+      "hybrid_or_sub": false,
+      "sector": "Technology"
+    },
+    {
+      "issuer": "Fox",
+      "trade_date": "10 Nov",
+      "rating": "NR",
+      "currency": "USD",
+      "size_usd_m": 8400,
+      "bonds": 7,
+      "tenors": "3y, 5y, 7y, 10y, 20y, 30y, 40y",
+      "spread_range": "+85 to +200",
+      "hybrid_or_sub": false,
+      "sector": "Telecoms & Media"
+    },
+    {
+      "issuer": "Apple",
+      "trade_date": "05 Nov",
+      "rating": "AA+",
+      "currency": "USD",
+      "size_usd_m": 7500,
+      "bonds": 7,
+      "tenors": "2y, 3y, 5y, 7y, 10y",
+      "spread_range": "+22 to +55",
+      "hybrid_or_sub": false,
+      "sector": "Technology"
+    },
+    {
+      "issuer": "Alphabet",
+      "trade_date": "02 Nov",
+      "rating": "AA",
+      "currency": "EUR",
+      "size_usd_m": 6878,
+      "bonds": 7,
+      "tenors": "2y, 4y, 6y, 9y, 13y, 19y",
+      "spread_range": "+96 to +167",
+      "hybrid_or_sub": false,
+      "sector": "Technology"
     }
   ],
   "notable_deals_count": 6,
   "notable_deals_count_by_sector": {
-    "Financials": 3,
-    "Consumer": 2,
-    "Technology": 1
+    "Technology": 5,
+    "Telecoms & Media": 1
   }
 }

@@ -1,30 +1,30 @@
 {
-  "window_start": "2026-09-01",
-  "window_end": "2026-11-24",
-  "deals": 145,
-  "bonds": 319,
-  "total_usd_bn": 293.5,
-  "avg_deal_usd_m": 2024.0,
+  "window_start": "2026-09-03",
+  "window_end": "2026-12-01",
+  "deals": 149,
+  "bonds": 331,
+  "total_usd_bn": 300.6,
+  "avg_deal_usd_m": 2018.0,
   "avg_bonds_per_deal": 2.2,
   "volume_by_currency_usd_bn": {
     "CAD": 4.7,
-    "EUR": 39.9,
+    "EUR": 40.5,
     "GBP": 6.7,
     "JPY": 1.9,
-    "USD": 240.4
+    "USD": 246.9
   },
   "volume_by_grade_usd_bn": {
-    "HY": 4.8,
-    "IG": 253.9,
-    "Unrated": 34.8
+    "HY": 4.3,
+    "IG": 262.2,
+    "Unrated": 34.2
   },
   "volume_by_sector_usd_bn": {
     "Technology": 106.0,
-    "Financials": 68.1,
-    "Industrials": 33.4,
-    "Healthcare": 24.2,
+    "Financials": 66.4,
+    "Industrials": 37.9,
+    "Healthcare": 24.8,
+    "Utilities": 21.5,
     "Consumer": 18.1,
-    "Utilities": 17.7,
     "Telecoms & Media": 9.4,
     "Energy": 9.1,
     "Government & Agency": 4.2,
@@ -32,22 +32,22 @@
     "Government &amp; Agency": 1.4
   },
   "median_senior_ig_spread_by_tenor_bps": {
-    "1-3y": 62.0,
+    "1-3y": 63.0,
     "10y": 100.0,
     "20y": 154.0,
     "30y+": 102.0,
-    "5y": 80.0,
-    "7y": 88.0
+    "5y": 82.0,
+    "7y": 92.0
   },
   "median_spread_by_rating_bps": {
     "A": 76.0,
     "A+": 69.0,
-    "A-": 81.0,
+    "A-": 82.0,
     "AA+": 35.0,
-    "AA-": 68.0,
+    "AA-": 83.0,
     "AAA": 60.0,
     "BB": 255.0,
-    "BB+": 220.0,
+    "BB+": 226.0,
     "BBB": 102.0,
     "BBB+": 98.0,
     "BBB-": 145.0
@@ -87,23 +87,23 @@
   "top_bookrunners": [
     {
       "bank": "Citigroup",
-      "deals": 68,
-      "credited_usd_m": 34163.0
+      "deals": 70,
+      "credited_usd_m": 34395.0
     },
     {
       "bank": "Morgan Stanley",
-      "deals": 57,
-      "credited_usd_m": 32070.0
+      "deals": 58,
+      "credited_usd_m": 32570.0
     },
     {
       "bank": "J.P. Morgan",
-      "deals": 77,
-      "credited_usd_m": 29557.0
+      "deals": 80,
+      "credited_usd_m": 30685.0
     },
     {
       "bank": "BofA Securities",
-      "deals": 81,
-      "credited_usd_m": 20845.0
+      "deals": 82,
+      "credited_usd_m": 20855.0
     },
     {
       "bank": "HSBC",
